@@ -129,6 +129,7 @@
   "devDependencies": {
     "@babel/core": "^8.1.2",
     "@eslint/js": "^10.0.1",
+    "@kui-editor/react": "link:../kui-editor/packages/react",
     "@playwright/test": "1.63.0",
     "@rolldown/plugin-babel": "^0.3.1",
     "@stackblitz/sdk": "^1.11.1",
