@@ -81,7 +81,6 @@ A rich text editor built on TipTap v3 with a toolbar, link panel, image upload a
 | Property | Description | Type | Default |
 | --- | --- | --- | --- |
 | value | Controlled value used with `onChange` | `string \| JSONContent` | - |
-| defaultValue | Initial content for uncontrolled usage | `string \| JSONContent` | - |
 | format | Output format of the value passed to `onChange` | `"html" \| "json"` | html |
 | placeholder | Placeholder shown while the document is empty | `string` | Localized default |
 | readOnly | Read-only mode hides the toolbar and blocks editing | `boolean` | false |
